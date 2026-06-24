@@ -17,3 +17,5 @@ async def async_view(request):
     loop = asyncio.get_event_loop()
     loop.create_task(http_call_async())
     return HttpResponse("Non-blocking HTTP request")
+
+    # Teste de Pull Request
